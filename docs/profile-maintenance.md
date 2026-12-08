@@ -1,22 +1,25 @@
 # Profile maintenance
 
-This public profile is a curated portfolio, not an infrastructure inventory or live health dashboard.
+## One source, generated outputs
 
-## Design source
+Edit `catalog/projects.json` for project metadata and `scripts/build-profile.mjs` for the presentation. Run:
 
-The source is [Signaal DESIGN.md](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/DESIGN.md) and the [ChefGroep standard](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/CHEFGROEP-STANDARD.md). The three-plane mark is reproduced without changing its paths or fills from [identity-mark.svg](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/extensions/chefgroep/assets/identity-mark.svg). The neutral surfaces use the Signaal palette; the identity colors are limited to the mark. This is a public profile adaptation, not a new design-system skin or an authentication surface.
+```sh
+node scripts/build-profile.mjs
+node scripts/build-profile.mjs --check
+python3 scripts/check_profile.py
+```
 
-The SVGs use local font fallbacks because remote fonts inside GitHub image assets are not reliable. Keep the composition static, the two themes synchronized and the essential profile content in native Markdown. There are no remote image services or tracking pixels.
+Commit the catalog, generator and generated files together. CI rejects stale generated output. The assets are static, local SVGs with light/dark versions, no remote fonts, no scripts, no trackers and no external rendering service. Project covers are conceptual diagrams; they do not display live state. The native Markdown remains the source of accessible project navigation.
 
-## Update checklist
+## Design provenance
 
-- Include only repositories confirmed public and non-archived. Verify descriptions, links, and any license claims against the source repository.
-- Never copy private repository names, internal hostnames, secrets, non-public roadmaps or operational metrics to this public profile.
-- Prefer stable descriptions to version numbers or claims of deployment status.
-- Keep the featured catalog concise. Link to the organization for everything else.
-- Run `python3 scripts/check_profile.py`. Preview the README on GitHub in light and dark mode, desktop and narrow/mobile widths.
-- Change both banner variants together. Do not add remote fonts, SVG scripting, external references or animation.
+The design follows [Signaal](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/DESIGN.md) and the [ChefGroep standard](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/CHEFGROEP-STANDARD.md). The three-plane mark preserves the exact paths and fills of [identity-mark.svg](https://github.com/GroepOnline/design-system/blob/2dd9394b183154f91f86dbe4c43260b1cfeaadff/extensions/chefgroep/assets/identity-mark.svg). The neutral palette and one functional accent are adapted for static GitHub assets. Font stacks deliberately fall back to installed system fonts. This is a profile-specific composition, not a new global design-system skin.
 
-## Rollback
+## Publication checklist
 
-Revert the profile change commit using a normal pull request. The profile does not deploy a service and does not change repository permissions or settings.
+- Verify every included repository is public and non-archived via GitHub. Check descriptions and install commands against its own README; do not infer licensing, availability or compatibility.
+- Keep private repositories, internal endpoints, credentials and non-public roadmap items out of all generated files.
+- Verify native links, both themes, narrow and desktop rendering and meaningful alternative text.
+- Check real GitHub Actions on the exact PR head. Review the rendered GitHub README; passing structural checks are not visual acceptance.
+- Use normal PRs; no settings or permissions changes are necessary. Roll back with a revert PR.
