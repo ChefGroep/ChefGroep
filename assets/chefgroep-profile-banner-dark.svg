@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">ChefGroep: agent infrastructure for real work</title>
+  <desc id="desc">An editorial engineering profile with the official three-plane ChefGroep mark.</desc>
+  <rect x="0.5" y="0.5" width="999" height="329" rx="12" fill="#1B1A19" stroke="#45413D"/>
+  <g font-family="General Sans, Arial, sans-serif" fill="#F0EEEB">
+    <text x="40" y="57" font-size="32" font-weight="600" letter-spacing="-1">ChefGroep</text>
+    <text x="42" y="294" font-size="23" font-weight="500" fill="#BBB7B1">GroepOnline / Engineering</text>
+  </g>
+  <path d="M42 80H662M42 260H662" stroke="#45413D" fill="none"/>
+  <g font-family="Instrument Serif, Georgia, serif" font-size="59" font-weight="400" letter-spacing="-1.2" fill="#F0EEEB">
+    <text x="40" y="155">Agent infrastructure</text>
+    <text x="40" y="221" font-style="italic">for real work.</text>
+  </g>
+  <rect x="702" y="24" width="274" height="282" rx="8" fill="#F7F6F5" stroke="#45413D"/>
+  <g transform="translate(722 54) scale(6.5)"><path d="M5 15.2a1.8 1.8 0 0 1 1.2-1.7L10 12v17.2a1.8 1.8 0 0 1-1.2 1.7L5 32V15.2Z" fill="#103D3B"/><path d="M15 9.2a1.8 1.8 0 0 1 1.2-1.7L20 6v23.2a1.8 1.8 0 0 1-1.2 1.7L15 32V9.2Z" fill="#176857"/><path d="M25 5.2a1.8 1.8 0 0 1 1.2-1.7L30 2v23.2a1.8 1.8 0 0 1-1.2 1.7L25 28V5.2Z" fill="#AE4E32"/></g>
+</svg>

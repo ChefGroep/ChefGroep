@@ -1,46 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-labelledby="pb-title pb-desc">
-  <title id="pb-title">ChefGroep — GroepOnline Engineering Account</title>
-  <desc id="pb-desc">Engineering profile banner for ChefGroep at GroepOnline covering distributed execution, workload orchestration, zero-trust identity, and Pi open-source tooling.</desc>
-  <defs>
-    <style>
-      .bg { fill: #0b1120; }
-      .grid { stroke: #1e293b; stroke-width: 1; }
-      .frame { fill: #111827; stroke: #1f2937; stroke-width: 1.5; }
-      .chip { fill: #0f172a; stroke: #334155; stroke-width: 1.3; }
-      .chip-teal { fill: #0f172a; stroke: #0d9488; stroke-width: 1.4; }
-      .h1 { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f8fafc; }
-      .sub { font: 400 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; }
-      .kicker { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #5eead4; letter-spacing: 0.1em; }
-      .label { font: 600 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e2e8f0; }
-      .meta { font: 400 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
-    </style>
-  </defs>
-
-  <rect width="1120" height="260" rx="10" class="bg"/>
-  <rect x="18" y="18" width="1084" height="224" rx="8" class="frame"/>
-
-  <text x="44" y="56" class="kicker">GROEPONLINE · NETHERLANDS · CHEFGROEP.ONLINE</text>
-  <text x="44" y="96" class="h1">ChefGroep</text>
-  <text x="44" y="122" class="sub">First-party agent infrastructure, distributed execution substrates, zero-trust auth &amp; multi-agent orchestration.</text>
-
-  <!-- 4 Stack Pillars -->
-  <rect x="44" y="148" width="244" height="68" rx="6" class="chip-teal"/>
-  <text x="60" y="172" class="label">Execution &amp; Fleet</text>
-  <text x="60" y="192" class="meta">Rust · Node 22 · Tailscale · Daytona</text>
-  <text x="60" y="207" class="meta">chefgroep-commander</text>
-
-  <rect x="304" y="148" width="244" height="68" rx="6" class="chip-teal"/>
-  <text x="320" y="172" class="label">Workload Orchestration</text>
-  <text x="320" y="192" class="meta">Go 1.27 · Valkey 9.0/9.1 · Lua</text>
-  <text x="320" y="207" class="meta">Smart-load-orchestra</text>
-
-  <rect x="564" y="148" width="244" height="68" rx="6" class="chip"/>
-  <text x="580" y="172" class="label">Zero-Trust Edge &amp; MCP</text>
-  <text x="580" y="192" class="meta">Cloudflare Workers · Durable Objects</text>
-  <text x="580" y="207" class="meta">OAuth 2.1 / OIDC · MCP Catalog</text>
-
-  <rect x="824" y="148" width="252" height="68" rx="6" class="chip"/>
-  <text x="840" y="172" class="label">Pi Open-Source Suite</text>
-  <text x="840" y="192" class="meta">TypeScript · SQLite · TUI</text>
-  <text x="840" y="207" class="meta">wishcraft · orchestrator · control</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">ChefGroep: agent infrastructure for real work</title>
+  <desc id="desc">An editorial engineering profile with the official three-plane ChefGroep mark.</desc>
+  <rect x="0.5" y="0.5" width="999" height="329" rx="12" fill="#F7F6F5" stroke="#D6D2CD"/>
+  <g font-family="General Sans, Arial, sans-serif" fill="#191919">
+    <text x="40" y="57" font-size="32" font-weight="600" letter-spacing="-1">ChefGroep</text>
+    <text x="42" y="294" font-size="23" font-weight="500" fill="#595653">GroepOnline / Engineering</text>
+  </g>
+  <path d="M42 80H662M42 260H662" stroke="#D6D2CD" fill="none"/>
+  <g font-family="Instrument Serif, Georgia, serif" font-size="59" font-weight="400" letter-spacing="-1.2" fill="#191919">
+    <text x="40" y="155">Agent infrastructure</text>
+    <text x="40" y="221" font-style="italic">for real work.</text>
+  </g>
+  <rect x="702" y="24" width="274" height="282" rx="8" fill="#FFFFFF" stroke="#D6D2CD"/>
+  <g transform="translate(722 54) scale(6.5)"><path d="M5 15.2a1.8 1.8 0 0 1 1.2-1.7L10 12v17.2a1.8 1.8 0 0 1-1.2 1.7L5 32V15.2Z" fill="#103D3B"/><path d="M15 9.2a1.8 1.8 0 0 1 1.2-1.7L20 6v23.2a1.8 1.8 0 0 1-1.2 1.7L15 32V9.2Z" fill="#176857"/><path d="M25 5.2a1.8 1.8 0 0 1 1.2-1.7L30 2v23.2a1.8 1.8 0 0 1-1.2 1.7L25 28V5.2Z" fill="#AE4E32"/></g>
 </svg>
