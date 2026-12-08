@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "source": "https://github.com/GroepOnline",
+  "designRevision": "2dd9394b183154f91f86dbe4c43260b1cfeaadff",
+  "projects": [
+    {
+      "group": "runtime",
+      "slug": "opencodex",
+      "name": "OpenCodex",
+      "description": "Local-first model gateway with OpenAI and Anthropic-compatible APIs, provider adapters and account pooling.",
+      "stack": "TypeScript",
+      "site": "https://opencodex.chefgroep.online/",
+      "install": "npm install -g @groeponline/opencodex",
+      "demo": "https://github.com/GroepOnline/opencodex#interactive-client-demos"
+    },
+    {
+      "group": "runtime",
+      "slug": "chefgroep-commander",
+      "name": "ChefGroep Commander",
+      "description": "Distributed local and remote execution, audited sessions and MCP interfaces. Source and runtime acceptance are separate.",
+      "stack": "Rust / JavaScript",
+      "site": "",
+      "install": "",
+      "demo": "https://github.com/GroepOnline/chefgroep-commander#product-direction-and-user-experience"
+    },
+    {
+      "group": "runtime",
+      "slug": "Smart-load-orchestra",
+      "name": "Smart Load Orchestra",
+      "description": "API-first workload orchestration for ephemeral compute, load balancing and dispatch.",
+      "stack": "Go / Valkey",
+      "site": "",
+      "install": "",
+      "demo": "https://github.com/GroepOnline/Smart-load-orchestra#interactive-qa-path"
+    },
+    {
+      "group": "pi",
+      "slug": "pi-agent-orchestrator",
+      "name": "Pi Agent Orchestrator",
+      "description": "Subagents, swarms, isolated worktrees, schedules and visible handoffs.",
+      "stack": "TypeScript",
+      "site": "https://orchestrator.chefgroep.online/",
+      "install": "pi install npm:@groeponline/pi-agent-orchestrator",
+      "demo": "https://github.com/GroepOnline/pi-agent-orchestrator#see-the-operator-surface"
+    },
+    {
+      "group": "pi",
+      "slug": "pi-wishcraft",
+      "name": "Pi Wishcraft",
+      "description": "Operator cockpit, status line, idea inbox, skills, hooks and policy.",
+      "stack": "TypeScript",
+      "site": "https://pi.dev/packages/@groeponline/pi-wishcraft",
+      "install": "pi install npm:@groeponline/pi-wishcraft",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-control",
+      "name": "Pi Control",
+      "description": "Inspect sessions, models, tools and state; make a bounded change and verify the result.",
+      "stack": "TypeScript",
+      "site": "https://pi.dev/packages/@groeponline/pi-control",
+      "install": "pi install npm:@groeponline/pi-control",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-missions",
+      "name": "Pi Missions",
+      "description": "Durable plans, acceptance criteria, evidence and resumable mission state.",
+      "stack": "TypeScript / SQLite",
+      "site": "https://pi.dev/packages/@groeponline/pi-missions",
+      "install": "pi install npm:@groeponline/pi-missions",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-tools",
+      "name": "Pi Tools",
+      "description": "Fast local path and content search using a shared Rust core.",
+      "stack": "Rust",
+      "site": "https://pi.dev/packages/@groeponline/pi-tools",
+      "install": "pi install npm:@groeponline/pi-tools",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "openai-pi",
+      "name": "OpenAI Pi",
+      "description": "Explicit Codex account and priority selection, with observed quota information.",
+      "stack": "JavaScript",
+      "site": "",
+      "install": "pi install npm:@groeponline/openai-pi",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-agent-control-extension",
+      "name": "Pi Agent Control",
+      "description": "Route terminal and browser work to drivers and record QA evidence.",
+      "stack": "TypeScript",
+      "site": "https://www.npmjs.com/package/@groeponline/pi-agent-control-extension",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-zai",
+      "name": "Pi Z.AI",
+      "description": "Provider diagnostics, cache visibility, thinking inspection and local metrics.",
+      "stack": "TypeScript",
+      "site": "https://pi.dev/packages/@groeponline/pi-zai",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-devin-extension",
+      "name": "Pi Devin Extension",
+      "description": "A Pi extension exploring autonomous software-engineering workflows inspired by Devin.",
+      "stack": "TypeScript",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "autoresearch-skill",
+      "name": "Autoresearch",
+      "description": "Bounded benchmark-driven optimization with safety guards and experiment state.",
+      "stack": "TypeScript",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "pi",
+      "slug": "pi-cli-search-tools",
+      "name": "Pi CLI Search Tools",
+      "description": "Additional command-line search tooling for the Pi ecosystem.",
+      "stack": "Shell",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "design",
+      "slug": "design-system",
+      "name": "Signaal",
+      "description": "Standalone design language, component catalog, token studio and documentation tooling.",
+      "stack": "HTML / CSS",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "design",
+      "slug": "pi-extensions-showcase",
+      "name": "Pi Extensions Showcase",
+      "description": "Remotion-based showcase of GroepOnline Pi extensions.",
+      "stack": "TypeScript",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "design",
+      "slug": "homebrew-tap",
+      "name": "GroepOnline Homebrew Tap",
+      "description": "Homebrew distribution entry point for GroepOnline tools.",
+      "stack": "Ruby",
+      "site": "",
+      "install": "",
+      "demo": ""
+    },
+    {
+      "group": "design",
+      "slug": "chatgpt-community-build",
+      "name": "ChatGPT Community Build",
+      "description": "Unofficial Linux build recipes, pinned upstream, tested patches and guarded releases; not affiliated with OpenAI.",
+      "stack": "JavaScript",
+      "site": "",
+      "install": "",
+      "demo": ""
+    }
+  ]
+}
