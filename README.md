@@ -5,11 +5,11 @@
 
 # ChefGroep Engineering
 
-**We build the tools behind agentic software development.** Model gateways, distributed execution, workload orchestration and a modular toolkit for Pi. Designed for developers who want to see, control and verify what their agents do.
+**First-party infrastructure for agentic software engineering.** Built in the Netherlands under [GroepOnline](https://github.com/GroepOnline): local-first model gateways, bounded distributed execution, ephemeral workload orchestration and a modular operator toolkit for Pi.
 
-[Website](https://chefgroep.online) · [GroepOnline](https://github.com/GroepOnline) · [All featured projects](docs/projects.md) · [Get started](#get-started) · [Engineering principles](#engineering-principles)
+[Website](https://chefgroep.online) · [GroepOnline Org](https://github.com/GroepOnline) · [Project catalog](docs/projects.md) · [Quick start](#quick-start) · [Engineering principles](#engineering-principles)
 
-## The infrastructure
+## Infrastructure & runtimes
 
 <a href="https://github.com/GroepOnline/opencodex">
 <picture>
@@ -18,7 +18,7 @@
 </picture>
 </a>
 
-**[OpenCodex](https://github.com/GroepOnline/opencodex)** · Local-first model gateway with OpenAI and Anthropic-compatible APIs, provider adapters and account pooling. [Website / package](https://opencodex.chefgroep.online/). [See it in action](https://github.com/GroepOnline/opencodex#interactive-client-demos).
+**[OpenCodex](https://github.com/GroepOnline/opencodex)** · Local-first model gateway with OpenAI and Anthropic-compatible APIs, 40+ provider adapters, account pooling and live dashboard. [Website / package](https://opencodex.chefgroep.online/). [See it in action](https://github.com/GroepOnline/opencodex#interactive-client-demos).
 
 <a href="https://github.com/GroepOnline/chefgroep-commander">
 <picture>
@@ -27,7 +27,7 @@
 </picture>
 </a>
 
-**[ChefGroep Commander](https://github.com/GroepOnline/chefgroep-commander)** · Distributed local and remote execution, audited sessions and MCP interfaces. Source and runtime acceptance are separate. [See it in action](https://github.com/GroepOnline/chefgroep-commander#product-direction-and-user-experience).
+**[ChefGroep Commander](https://github.com/GroepOnline/chefgroep-commander)** · Distributed execution substrate: native commanderd daemon, audited local/remote sessions, MCP interfaces and secure device routing. [See it in action](https://github.com/GroepOnline/chefgroep-commander#product-direction-and-user-experience).
 
 <a href="https://github.com/GroepOnline/Smart-load-orchestra">
 <picture>
@@ -36,7 +36,10 @@
 </picture>
 </a>
 
-**[Smart Load Orchestra](https://github.com/GroepOnline/Smart-load-orchestra)** · API-first workload orchestration for ephemeral compute, load balancing and dispatch. [See it in action](https://github.com/GroepOnline/Smart-load-orchestra#interactive-qa-path).
+**[Smart Load Orchestra](https://github.com/GroepOnline/Smart-load-orchestra)** · Self-learning 3-plane workload orchestrator and ephemeral compute load balancer built in Go 1.27 and Valkey with atomic Lua fencing. [See it in action](https://github.com/GroepOnline/Smart-load-orchestra#interactive-qa-path).
+
+- **[Coding Provider Manager (cpm)](https://github.com/GroepOnline/coding-provider-manager)** · Interactive and agent-native local control plane for coding-model providers, API-key & OAuth pools, quota tracking and MCP servers.
+- **[Kater](https://github.com/GroepOnline/kater-dev-tools)** · Open-source execution and integration gateway for AI agents covering toolkits, connections, actions and MCP providers.
 
 ## The Pi ecosystem
 
@@ -47,59 +50,58 @@
 </picture>
 </a>
 
-**[Pi Agent Orchestrator](https://github.com/GroepOnline/pi-agent-orchestrator)** · Subagents, swarms, isolated worktrees, schedules and visible handoffs. [Website / package](https://orchestrator.chefgroep.online/). [See it in action](https://github.com/GroepOnline/pi-agent-orchestrator#see-the-operator-surface).
+**[Pi Agent Orchestrator](https://github.com/GroepOnline/pi-agent-orchestrator)** · Multi-agent orchestration for Pi: subagents, swarms, isolated worktrees, schedules, visible handoffs and live TUI observability. [Website / package](https://orchestrator.chefgroep.online/). [See it in action](https://github.com/GroepOnline/pi-agent-orchestrator#see-the-operator-surface).
 
-Turn a Pi session into an operator workspace, a team of agents or a durable mission. Pick the tools you need; they are independently maintained projects, not a promised turnkey integration.
+Turn any Pi session into an operator cockpit, a coordinated swarm or a durable mission. Each package is independently maintained — adopt only what fits your workflow.
 
-- **[Pi Wishcraft](https://github.com/GroepOnline/pi-wishcraft)** · Operator cockpit, status line, idea inbox, skills, hooks and policy. [Website / package](https://pi.dev/packages/@groeponline/pi-wishcraft).
-- **[Pi Control](https://github.com/GroepOnline/pi-control)** · Inspect sessions, models, tools and state; make a bounded change and verify the result. [Website / package](https://pi.dev/packages/@groeponline/pi-control).
-- **[Pi Missions](https://github.com/GroepOnline/pi-missions)** · Durable plans, acceptance criteria, evidence and resumable mission state. [Website / package](https://pi.dev/packages/@groeponline/pi-missions).
-- **[Pi Tools](https://github.com/GroepOnline/pi-tools)** · Fast local path and content search using a shared Rust core. [Website / package](https://pi.dev/packages/@groeponline/pi-tools).
-- **[OpenAI Pi](https://github.com/GroepOnline/openai-pi)** · Explicit Codex account and priority selection, with observed quota information.
-- **[Pi Agent Control](https://github.com/GroepOnline/pi-agent-control-extension)** · Route terminal and browser work to drivers and record QA evidence. [Website / package](https://www.npmjs.com/package/@groeponline/pi-agent-control-extension).
-- **[Pi Z.AI](https://github.com/GroepOnline/pi-zai)** · Provider diagnostics, cache visibility, thinking inspection and local metrics. [Website / package](https://pi.dev/packages/@groeponline/pi-zai).
-- **[Pi Devin Extension](https://github.com/GroepOnline/pi-devin-extension)** · A Pi extension exploring autonomous software-engineering workflows inspired by Devin.
-- **[Autoresearch](https://github.com/GroepOnline/autoresearch-skill)** · Bounded benchmark-driven optimization with safety guards and experiment state.
-- **[Pi CLI Search Tools](https://github.com/GroepOnline/pi-cli-search-tools)** · Additional command-line search tooling for the Pi ecosystem.
+- **[Pi Wishcraft](https://github.com/GroepOnline/pi-wishcraft)** · Operator cockpit for Pi: status bar, idea inbox, skills, bash mode, hooks and policy. [Website / package](https://pi.dev/packages/@groeponline/pi-wishcraft).
+- **[Pi Control](https://github.com/GroepOnline/pi-control)** · Runtime inspection and QA for Pi: inspect sessions, models, tools and state; apply bounded changes and verify the outcome. [Website / package](https://pi.dev/packages/@groeponline/pi-control).
+- **[Pi Missions](https://github.com/GroepOnline/pi-missions)** · Durable mission orchestration for Pi: plans, acceptance criteria, evidence trails and resumable state across restarts. [Website / package](https://pi.dev/packages/@groeponline/pi-missions).
+- **[Pi Tools](https://github.com/GroepOnline/pi-tools)** · Fast local file and content search for Pi and developer tools, powered by a shared Rust core. [Website / package](https://pi.dev/packages/@groeponline/pi-tools).
+- **[OpenAI Pi](https://github.com/GroepOnline/openai-pi)** · Explicit Codex account selection, priority routing and observed quota snapshots for Pi.
+- **[Pi Agent Control](https://github.com/GroepOnline/pi-agent-control-extension)** · Route terminal and browser work to drivers and turn recorded runs into QA evidence, screenshots, casts or showcase video. [Website / package](https://www.npmjs.com/package/@groeponline/pi-agent-control-extension).
+- **[Pi Z.AI](https://github.com/GroepOnline/pi-zai)** · Provider diagnostics, cache visibility, thinking inspection and local metrics for Pi. [Website / package](https://pi.dev/packages/@groeponline/pi-zai).
+- **[Autoresearch](https://github.com/GroepOnline/autoresearch-skill)** · Bounded benchmark-driven repository optimization with safety guards, JSONL state and experiment loops.
+- **[Pi Devin Extension](https://github.com/GroepOnline/pi-devin-extension)** · Pi extension exploring autonomous software-engineering workflows inspired by Devin.
+- **[Pi CLI Search Tools](https://github.com/GroepOnline/pi-cli-search-tools)** · Practical, non-interactive command-line search patterns for ripgrep, fzf, jq, awk, sed, grep, find and xargs. [Website / package](https://www.npmjs.com/package/@groeponline/pi-cli-search-tools).
 
-## Get started
+## Quick start
 
-**Choose a model gateway:** if OpenCodex fits your environment, check the [installation prerequisites](https://github.com/GroepOnline/opencodex#get-started), then install it:
+**Run a local-first model gateway** — review the [OpenCodex prerequisites](https://github.com/GroepOnline/opencodex#get-started), then install:
 
 ```sh
 npm install -g @groeponline/opencodex
 ```
 
-**Extend an existing Pi installation:** choose a package for your workflow. Check the project's README for version requirements and settings before installing.
+**Extend an existing Pi installation** — pick the packages you need (check each README for version requirements):
 
-| I want to… | Install with Pi |
+| Goal | Install with Pi |
 | --- | --- |
-| Work with a team of agents | ` pi install npm:@groeponline/pi-agent-orchestrator ` |
-| Make my terminal an operator cockpit | ` pi install npm:@groeponline/pi-wishcraft ` |
-| Inspect and verify runtime state | ` pi install npm:@groeponline/pi-control ` |
-| Resume long-running work | ` pi install npm:@groeponline/pi-missions ` |
-| Search code and files locally | ` pi install npm:@groeponline/pi-tools ` |
-| Select Codex accounts and priority | ` pi install npm:@groeponline/openai-pi ` |
+| Coordinate subagents, swarms & worktrees | `pi install npm:@groeponline/pi-agent-orchestrator` |
+| Turn your terminal into an operator cockpit | `pi install npm:@groeponline/pi-wishcraft` |
+| Inspect sessions, tools & runtime state | `pi install npm:@groeponline/pi-control` |
+| Run durable, resumable missions | `pi install npm:@groeponline/pi-missions` |
+| Search code & files with a Rust core | `pi install npm:@groeponline/pi-tools` |
+| Route Codex accounts with quota visibility | `pi install npm:@groeponline/openai-pi` |
 
-## Design, distribution & experiments
+## Design, factory & distribution
 
-- **[Signaal](https://github.com/GroepOnline/design-system)** · Standalone design language, component catalog, token studio and documentation tooling.
+- **[Signaal](https://github.com/GroepOnline/design-system)** · Standalone design language, component catalog, token studio, docs renderer and taste system.
+- **[Dark Factory](https://github.com/GroepOnline/dark-factory)** · Public teaching kitchen with Poteto-matched factory OS recipes for autonomous engineering workflows.
+- **[Devin Factory Plugins](https://github.com/GroepOnline/devin-factory-plugins)** · Dark Factory Devin plugin marketplace bundling converted factory workflows and engineering baselines.
 - **[Pi Extensions Showcase](https://github.com/GroepOnline/pi-extensions-showcase)** · Remotion-based showcase of GroepOnline Pi extensions.
-- **[GroepOnline Homebrew Tap](https://github.com/GroepOnline/homebrew-tap)** · Homebrew distribution entry point for GroepOnline tools.
-- **[ChatGPT Community Build](https://github.com/GroepOnline/chatgpt-community-build)** · Unofficial Linux build recipes, pinned upstream, tested patches and guarded releases; not affiliated with OpenAI.
+- **[GroepOnline Homebrew Tap](https://github.com/GroepOnline/homebrew-tap)** · Homebrew distribution entry point for GroepOnline CLI tools.
+- **[ChatGPT Community Build](https://github.com/GroepOnline/chatgpt-community-build)** · Unofficial Linux build recipes with pinned upstream, tested patches and guarded releases; not affiliated with OpenAI.
 
 ## Engineering principles
 
-**Evidence before claims.** Test the exact revision. Distinguish source, published artifacts and live runtime behavior.
+- **Evidence before claims.** Verify the exact revision. Keep source, published artifacts and live runtime behavior strictly separate.
+- **Control before autonomy.** Explicit capabilities, bounded execution, auditable decisions and recoverable handoffs.
+- **Composition over lock-in.** Local-first where it fits, stable interfaces between components and clear ownership of state.
+- **Interfaces as instruments.** The [Signaal design language](https://github.com/GroepOnline/design-system) favors calm surfaces, high-signal telemetry and visible proof.
 
-**Control before autonomy.** Explicit capabilities, bounded execution, auditable decisions and recoverable handoffs.
+## Explore GroepOnline
 
-**Composition over lock-in.** Local-first where it fits, stable interfaces between components and clear ownership of state.
-
-**Interfaces as instruments.** The [Signaal design language](https://github.com/GroepOnline/design-system) prioritizes calm surfaces, useful activity and visible evidence.
-
-## Explore the work
-
-Browse the [project catalog](docs/projects.md), visit the [GroepOnline repositories](https://github.com/orgs/GroepOnline/repositories?type=public), or open a project README for its documentation, licensing and contribution guidance.
+Browse the [full public catalog](docs/projects.md), explore [GroepOnline public repositories](https://github.com/orgs/GroepOnline/repositories?type=public), or open any repository README for licensing, setup and contribution details.
 
 <sub>ChefGroep is the engineering profile for GroepOnline. Covers are conceptual illustrations, not runtime screenshots. Public source availability does not establish production availability or an open-source license.</sub>
